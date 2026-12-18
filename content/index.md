@@ -1,6 +1,6 @@
 ---
 title: 🌟 Yay, MEDICAL CODING!!! 🌟
-last_updated: 2026-09-30
+last_updated: 2026-12-17
 publish: false
 ---
 
@@ -22,7 +22,7 @@ My medical coding hub is for the specialties that I code for my employer. These 
 
 ### **High‑Yield References**
 
-- **[[MDM Tables]]**
+- **[[Facility Billing Handbook]]** (a good place to start)
 - **[[Facility E&M Quick Guide]]**
 - **[[Status Indicators Quick Reference]]**
 - **[[UB‑04 Field Reference]]**
@@ -32,6 +32,7 @@ My medical coding hub is for the specialties that I code for my employer. These 
 - **[[List of Medical Terminology Modifiers & Medical Decision Making Levels]]**
 
 ### **Coding Rules & Guides**
+- **[[Mastering Medical Coding Compliance; Evaluation, Management, and Surgical Coding Rules]]**
 - **[[Inpatient E&M Codes]]**
 - **[[Proper Use of Modifiers 59, XE, XP, XS & XU]]**
 - **[[List of Phobias]]**
@@ -40,7 +41,9 @@ My medical coding hub is for the specialties that I code for my employer. These 
 ---
 
 # 🩹 Practice & Scenarios
->
+
+<br>
+
 ### **Coding Practice**
 - **[[Otolaryngology Practice Coding Scenarios]]**
 - **[[Practice Case 1 - {{Urology}}]]**
@@ -58,7 +61,9 @@ My medical coding hub is for the specialties that I code for my employer. These 
 ---
 
 # 🧬 CIC Exam Prep
->
+
+<br>
+
 ### **CIC Study Tools**
 - **[[CIC Study Plan]]**
 - **[[Comprehensive Study Guide and Briefing for the AAPC CIC Certification Exam]]**

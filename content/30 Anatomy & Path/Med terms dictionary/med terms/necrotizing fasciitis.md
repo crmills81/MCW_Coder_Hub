@@ -32,6 +32,7 @@ roots:
 forms: noun
 alphabet: N
 definition: A rapidly spreading, life-threatening bacterial infection and death of the fascia and surrounding subcutaneous tissue that requires urgent surgical debridement and antibiotics.
+last_updated: 2026-11-17
 ---
 
 
@@ -164,8 +165,50 @@ _____
 > | **[[97605]]**|Negative pressure wound therapy, non-disposable system, total wound surface area less than or equal to 50 sq cm|
 > | **[[97606]]**|Negative pressure wound therapy, non-disposable system, total wound surface area greater than 50 sq cm|
 > 
+> ---
 > 
 > ⚠️ **Coding Note**: Using **2026 ICD-10-CM and CPT convention**s, assign **[[M72.6]]** for documented **[[necrotizing fasciitis]]**; the code does not require laterality, but the operative note should identify the **anatomic site, involved fascia, and total surface area** debrided because those details support **CPT selection** and **add-on units**. When a specific organism is documented, add the appropriate organism code such as **[[B95.0]], [[B95.61]], [[B95.62]], [[B96.5]]**, or **[[B96.89]]**; when **[[sepsis]]** or **severe sepsis** is present, follow the **ICD-10-CM sepsis guidelines** and sequence the systemic infection and **[[R65.20]]** or **[[R65.21]]** with the localized infection as appropriate to the admission reason. Do **not** **undercode** as simple **[[cellulitis]]** when the documentation says **fascial [[necrosis]], dishwater drainage, crepitus, rapidly spreading infection, or pain out of proportion**; those phrases should prompt a physician query for **[[necrotizing fasciitis]]** or **necrotizing** soft tissue infection. For profee claims, report **[[11004]]** and **[[11005]]** for **necrotizing-[[fasciitis]] [[debridement]]** and do not report **[[11043]]**-[**[11047]]** with **[[11004]]** or **[[11005]]** for the same wound; **add-on codes** require the primary code and measured wound area. Payers may require documentation of polymicrobial versus monomicrobial disease, **MRSA/MSSA status**, and **sepsis/shock status for authorization of intensive treatment, repeat [[debridement]], and negative pressure wound therapy** such as **[[97605]]** or **[[97606]]**.
+> 
+> ---
+> 
+> ### **ICD-10 Code [M72.6](https://www.icd10free.com/diagnoses/M72.6): Necrotizing fasciitis** (Billable)
+> <sup>Added 11/17/2026</sup>
+> 
+> 
+> ### **Medicare Inpatient DRG Payment Data**
+> 
+> If admitted to the hospital with **[M72.6](https://www.icd10free.com/diagnoses/M72.6)** as a principal diagnosis, the resulting DRG assignments and average Medicare payment rates include:
+> 
+> - **DRG 557: Tendonitis, Myositis and Bursitis WITH MCC**
+>     
+>     - **Medicare Payment:** $11,706.67
+>     - **Total Payment:** $14,149.43
+>     - **Average Hospital Charge:** $69,563.94
+>     - **Discharges:** 5,028
+>     
+> - **DRG 558: Tendonitis, Myositis and Bursitis WITHOUT MCC**
+>     
+>     - **Medicare Payment:** $6,558.63
+>     - **Total Payment:** $8,690.49
+>     - **Average Hospital Charge:** $41,521.44
+>     - **Discharges:** 7,456
+>     
+> 
+> ---
+> 
+> ### **Coding & Documentation Risks**
+> 
+> - **Failure to Document Causative Organism:**
+>     
+>     - _Risk:_ Not identifying or documenting the specific infectious agent (e.g., Group A Strep) can lead to non-compliance with coding standards, audit flags, and potential claim denials.
+>     
+> - **Incorrect Code Assignment (e.g., using [L03.11](https://www.icd10free.com/diagnoses/L03.11) instead of [M72.6](https://www.icd10free.com/diagnoses/M72.6)):**
+>     
+>     - _Risk:_ Coding necrotizing fasciitis as cellulitis (**[L03.11](https://www.icd10free.com/diagnoses/L03.11)**) leads to improper DRG assignment, significantly reduced reimbursement, and non-compliance with ICD-10 coding guidelines.
+>     
+> - **Lack of Surgical Documentation:**
+>     - _Risk:_ Failure to document surgical findings (e.g., debridement notes, fascial necrosis visual confirmation) in clinical documentation can lead to severe audit issues and DRG downgrades.
+
 > 
 _____
 

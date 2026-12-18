@@ -83,6 +83,4 @@ MDM level is based on **2 of the 3** elements:
 
 # 🔗 Cross‑Links
 - [[CIC Study Notes]]
-- [[Coding Scenarios]]
 - [[Audit Checklists]]
-- [[Coding Career OS Canvas]]

@@ -65,7 +65,7 @@ _____
 > 
 > - **[[tendinosis]]** — the chronic, non-inflammatory degenerative **[[tendon]]** condition distinguished by collagen **disorganization**, mucoid **degeneration**, and absence of active **inflammatory** infiltrate on histopathology; often miscoded as **[[tendinitis]]** in clinical documentation — the key distinction is chronicity and mechanism, not symptom severity
 > - **[[tenosynovitis]]** — **[[inflammation]]** of the tendon *and* its surrounding synovial sheath (**tendon + synovial envelope**); coded separately under M65.x; clinical examples include de Quervain (**[[M65.4]]**) and trigger finger (M65.3x) — both **[[tendinitis]]** AND **[[tenosynovitis]]** involve pain along a tendon, but **[[tenosynovitis]]** also involves the sheath
-> - **[[enthesopathy]]** — pathology specifically at the tendon's or ligament's bony attachment (enthesis); coded under M77.x; lateral **[[epicondylitis]]** (tennis elbow — **[[M77.11]]/[[M77.12]]**) and plantar fasciitis (**[[M72.2]]**) are enthesopathies, though colloquially called "**tendinitis**"
+> - **[[enthesopathy]]** — pathology specifically at the tendon's or ligament's bony attachment (enthesis); coded under M77.x; lateral **[[epicondylitis]]** (tennis elbow — **[[M77.11]]/[[M77.12]]**) and plantar fasciitis (**[[M72.20]]**) are enthesopathies, though colloquially called "**tendinitis**"
 > - **[[bursitis]]** — **inflammation** of the synovial bursa, which frequently co-exists with tendinitis at the same anatomic site (**e.g., subacromial bursitis + rotator cuff tendinitis**); coded separately under M70.x or M75.5 for shoulder
 > - **tendon rupture** — complete or partial structural failure of the **[[tendon]]**; the end-stage complication of chronic **tendinopathy**; coded under M66.x (**spontaneous**) or S-codes (traumatic) — distinct from **tendinitis**, which involves **[[inflammation]]** without structural discontinuity
 > - **[[tendinopathy]]** — the modern umbrella term preferred in sports medicine and physical therapy literature to describe any painful tendon disorder without implying a specific pathological mechanism; encompasses **tendinitis**, **[[tendinosis]]**, and **[[paratendinitis]]**
@@ -185,7 +185,7 @@ _____
 > 
 > |Code|Description|
 > |---|---|
-> |**[[M72.2]]**|Plantar fascial fibromatosis (plantar fasciitis — *note: coded under M72, not M77*)|
+> |**[[M72.20]]**|Plantar fascial fibromatosis (plantar fasciitis — *note: coded under M72, not M77*)|
 > |**[[M77.31]]**|Calcaneal spur, right foot|
 > |**[[M77.32]]**|Calcaneal spur, left foot|
 > |**[[M77.30]]**|Calcaneal spur, unspecified foot|

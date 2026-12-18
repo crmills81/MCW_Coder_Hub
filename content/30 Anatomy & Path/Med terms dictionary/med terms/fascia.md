@@ -58,7 +58,7 @@ _____
 > - **Deep fascia** _(dense fibrous layer investing individual muscles into discrete compartments — site of compartment syndrome)_
 > - **Superficial fascia** _(subcutaneous fatty connective tissue layer, distinct from deep fascia)_
 > - **Palmar fascial fibromatosis (Dupuytren's contracture)** _(progressive thickening and contracture of the palmar fascia; [[M72.0]])_
-> - **Plantar fascial fibromatosis** _(nodular thickening of the plantar fascia, distinct from plantar fasciitis/heel pain; [[M72.2]])_
+> - **Plantar fascial fibromatosis** _(nodular thickening of the plantar fascia, distinct from plantar fasciitis/heel pain; [[M72.20]])_
 > - **Necrotizing fasciitis** _(rapidly progressive, life-threatening bacterial infection of fascia and subcutaneous tissue; [[M72.6]])_
 > - **Fasciitis** _(general inflammation of fascia not otherwise specified; coded under [[M72.8]])_
 > - **Compartment syndrome** _(elevated pressure within a closed fascial compartment compromising perfusion; nontraumatic form coded M79.A-, traumatic form coded T79.A-)_
@@ -76,7 +76,7 @@ _____
 > - **Fasciogenic** — adjective describing pain, [[contracture]], or dysfunction originating from fascial tissue rather than muscle or joint
 > - **[[Apoptosis]]** — programmed cell death that, when dysregulated, contributes to the abnormal fibroblast proliferation seen in fascial fibromatoses
 > - **Fournier's gangrene** — [[necrotizing fasciitis]] of the external genitalia and perineum, a urology-relevant surgical emergency requiring [[debridement]]; [[N49.3]]
-> - **Plantar fasciitis (heel pain)** — the common inflammatory/degenerative heel condition often loosely called "fasciitis" but coded as plantar fascial fibromatosis; [[M72.2]]
+> - **Plantar fasciitis (heel pain)** — the common inflammatory/degenerative heel condition often loosely called "fasciitis" but coded as plantar fascial fibromatosis; [[M72.20]]
 > - **[[Fasciotomy]]** — the primary surgical treatment for compartment syndrome, involving longitudinal incision of the deep fascia to relieve pressure; CPT [[27600]]-[[27602]]
 
 _____
@@ -92,7 +92,7 @@ _____
 > |---|---|
 > |**[[M72.0]]**|Palmar fascial fibromatosis [Dupuytren]|
 > |**[[M72.1]]**|Knuckle pads|
-> |**[[M72.2]]**|Plantar fascial fibromatosis|
+> |**[[M72.20]]**|Plantar fascial fibromatosis|
 > |**[[M72.4]]**|Pseudosarcomatous fibromatosis|
 > |**[[M72.6]]**|Necrotizing fasciitis|
 > |**[[M72.8]]**|Other fibroblastic disorders (includes fasciitis NOS)|

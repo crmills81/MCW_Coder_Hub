@@ -80,7 +80,7 @@ definition: Bleeding into the brain parenchyma or cerebral hemispheres from a ru
 > [!danger]+ ### 🔗 RELATED TERMS
 > 
 > - **[[cerebral infarction]]** — the ischemic counterpart to [[cerebral hemorrhage]]; caused by arterial occlusion rather than rupture (I63.x); distinguished by CT imaging — infarction appears hypodense, hemorrhage hyperdense on noncontrast CT
-> - **[[Subarachnoid hemorrhage]]** — bleeding into the subarachnoid space (between arachnoid and pia mater) rather than into brain parenchyma; most often from aneurysm rupture; coded I60.x, not I61.x
+> - **[[subarachnoid hemorrhage]]** — bleeding into the subarachnoid space (between arachnoid and pia mater) rather than into brain parenchyma; most often from aneurysm rupture; coded I60.x, not I61.x
 > - **[[Subdural hematoma]]** — collection of blood between the dura and arachnoid layers; coded I62.0x; extraparenchymal and often traumatic in origin
 > - **[[Hypertension]]** — the single most common cause of nontraumatic ICH (approximately 50-70% of cases); code I10 additionally whenever hypertension is a contributing or underlying condition
 > - **Cerebral amyloid angiopathy** — age-related amyloid deposition in cortical and leptomeningeal vessels; primary risk factor for lobar ICH in the elderly; coded [[I68.0]]

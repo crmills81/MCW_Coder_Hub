@@ -31,7 +31,7 @@ definition: A benign but often locally invasive proliferation of fibrous connect
 ---
 
 >[!Note] DEFINITION of [[fibromatosis]]
->**[[fibromatosis]]** is a **group of benign fibroblastic proliferations characterized by the growth of dense, collagen-rich fibrous tissue that forms nodules, cords, or infiltrative masses**, most often within **fascia, tendon sheaths, or [[subcutaneous]] tissue**. It differs from a solitary **[[fibroma]]** in that it tends to be multifocal, infiltrative, or recurrent rather than a single well-circumscribed mass, and it differs from **[[fibrosarcoma]]** in that it lacks metastatic potential despite sometimes aggressive local behavior. The underlying mechanism involves **clonal proliferation of myofibroblasts** and **excessive deposition of collagen and extracellular matrix**, driven in many cases by Wnt/β-catenin pathway dysregulation. Superficial forms are typically reactive or idiopathic (**e.g., palmar and plantar fibromatosis**), while deep forms such as aggressive fibromatosis (**desmoid tumor**) behave more like a locally destructive neoplasm of uncertain biologic behavior. Clinically relevant subtypes include **palmar fascial fibromatosis/Dupuytren contracture** (**[[M72.0]]**), **plantar fascial fibromatosis/Ledderhose disease** (**[[M72.2]]**), **knuckle pads** (**[[M72.1]]**), **[[pseudosarcomatous]] [[fibromatosis]]** (**[[M72.4]]**), and desmoid tumor by anatomic site (**[[D48.110]]**-**[[D48.119]]**). It is most often confused with **[[fibroma]]** (a discrete **benign tumor**, not an infiltrative process) and with **[[fibrosarcoma]]** (**a malignant, [[metastasis]]-capable soft tissue sarcoma**).
+>**[[fibromatosis]]** is a **group of benign fibroblastic proliferations characterized by the growth of dense, collagen-rich fibrous tissue that forms nodules, cords, or infiltrative masses**, most often within **fascia, tendon sheaths, or [[subcutaneous]] tissue**. It differs from a solitary **[[fibroma]]** in that it tends to be multifocal, infiltrative, or recurrent rather than a single well-circumscribed mass, and it differs from **[[fibrosarcoma]]** in that it lacks metastatic potential despite sometimes aggressive local behavior. The underlying mechanism involves **clonal proliferation of myofibroblasts** and **excessive deposition of collagen and extracellular matrix**, driven in many cases by Wnt/β-catenin pathway dysregulation. Superficial forms are typically reactive or idiopathic (**e.g., palmar and plantar fibromatosis**), while deep forms such as aggressive fibromatosis (**desmoid tumor**) behave more like a locally destructive neoplasm of uncertain biologic behavior. Clinically relevant subtypes include **palmar fascial fibromatosis/Dupuytren contracture** (**[[M72.0]]**), **plantar fascial fibromatosis/Ledderhose disease** (**[[M72.20]]**), **knuckle pads** (**[[M72.1]]**), **[[pseudosarcomatous]] [[fibromatosis]]** (**[[M72.4]]**), and desmoid tumor by anatomic site (**[[D48.110]]**-**[[D48.119]]**). It is most often confused with **[[fibroma]]** (a discrete **benign tumor**, not an infiltrative process) and with **[[fibrosarcoma]]** (**a malignant, [[metastasis]]-capable soft tissue sarcoma**).
 
 _____
 
@@ -55,8 +55,8 @@ _____
 > - **Desmoid tumor** _(preferred clinical term for deep/aggressive fibromatosis; coded by anatomic site under **[[D48.110]]**-**[[D48.119]]**)_
 > - **Palmar fibromatosis** _(fibromatosis of the palmar fascia; synonymous with Dupuytren's contracture; **[[M72.0]]**)_
 > - **Dupuytren's contracture** _(clinical name for palmar fascial fibromatosis when flexion contracture of the digits is present; **[[M72.0]]**)_
-> - **Plantar fibromatosis** _(fibromatosis of the plantar fascia; **[[M72.2]]**)_
-> - **Ledderhose disease** _(eponym for plantar fascial fibromatosis; **[[M72.2]]**)_
+> - **Plantar fibromatosis** _(fibromatosis of the plantar fascia; **[[M72.20]]**)_
+> - **Ledderhose disease** _(eponym for plantar fascial fibromatosis; **[[M72.20]]**)_
 > - **Knuckle pads** _(fibromatosis over the dorsal proximal interphalangeal joints, often coexisting with Dupuytren's; **[[M72.1]]**)_
 > - **Pseudosarcomatous fibromatosis** _(reactive proliferative fibrous lesion that mimics sarcoma histologically but is benign; **[[M72.4]]**)_
 > - **Infantile digital fibromatosis** _(rare pediatric fibrous nodule of the fingers/toes, typically resolving spontaneously)_
@@ -91,7 +91,7 @@ _____
 > |---|---|
 > |**[[M72.0]]**|Palmar fascial fibromatosis [Dupuytren]|
 > |**[[M72.1]]**|Knuckle pads|
-> |**[[M72.2]]**|Plantar fascial fibromatosis|
+> |**[[M72.20]]**|Plantar fascial fibromatosis|
 > |**[[M72.4]]**|Pseudosarcomatous fibromatosis|
 > |**[[M72.8]]**|Other fibroblastic disorders|
 > |**[[M72.9]]**|Fibroblastic disorder, unspecified|
@@ -142,7 +142,7 @@ _____
 > 
 > ---
 > 
-> > ⚠️ **Coding Note:** **[[M72.0]]** and **[[M72.2]]** have no laterality or site-specific sub-characters, so the affected hand or foot must be documented in the clinical note even though it does not change the code. Sequencing depends on lesion type: **superficial fibromatosis** (**M72 category**) is coded as a definitive diagnosis, while **desmoid tumor** uses the **D48.11-** site-specific family effective October 1, 2023 — never report the deleted parent code **D48.1- or category** heading **D48.11**, both of which are now non-billable. A common undercoding trap is reporting only the injection (**[[20527]]**) without the follow-up manipulation (**[[26341]]**) for collagenase-treated **Dupuytren's contracture**, since both are separately billable on different dates of service. For **desmoid [[tumor]] [[excision]]**, confirm intraoperative documentation of tumor depth (**[[subcutaneous]]** vs. **[[subfascial]]**) and size in centimeters, since code selection within each anatomic family hinges entirely on that measurement. Payers frequently require prior authorization and pathology confirmation for desmoid tumor resection codes (**[[22900]]**-**[[22905]]**) given overlap with soft tissue **[[sarcoma]]** coding, and **FAP/Gardner syndrome association** should be flagged for genetic counseling documentation when coding **[[D48.114]]**.
+> > ⚠️ **Coding Note:** **[[M72.0]]** and **[[M72.20]]** have no laterality or site-specific sub-characters, so the affected hand or foot must be documented in the clinical note even though it does not change the code. Sequencing depends on lesion type: **superficial fibromatosis** (**M72 category**) is coded as a definitive diagnosis, while **desmoid tumor** uses the **D48.11-** site-specific family effective October 1, 2023 — never report the deleted parent code **D48.1- or category** heading **D48.11**, both of which are now non-billable. A common undercoding trap is reporting only the injection (**[[20527]]**) without the follow-up manipulation (**[[26341]]**) for collagenase-treated **Dupuytren's contracture**, since both are separately billable on different dates of service. For **desmoid [[tumor]] [[excision]]**, confirm intraoperative documentation of tumor depth (**[[subcutaneous]]** vs. **[[subfascial]]**) and size in centimeters, since code selection within each anatomic family hinges entirely on that measurement. Payers frequently require prior authorization and pathology confirmation for desmoid tumor resection codes (**[[22900]]**-**[[22905]]**) given overlap with soft tissue **[[sarcoma]]** coding, and **FAP/Gardner syndrome association** should be flagged for genetic counseling documentation when coding **[[D48.114]]**.
 
 _____
 

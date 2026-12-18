@@ -20,7 +20,7 @@ definition: Inflammation or degeneration of the thick band of tissue that runs a
 ---
 
 >[!Note] DEFINITION of [[plantar fasciitis]]
->**[[plantar fasciitis]]** is **the inflammation** or, more accurately, **the degeneration of the plantar fascia, the thick aponeurotic band of tissue on the plantar surface of the foot that supports the medial longitudinal arch**. Clinically, it is distinguished from a heel spur, which is a bony outgrowth that often co-occurs but is not the primary source of pain, and from **[[Achilles tendinitis]]**, which affects the posterior heel. The underlying pathophysiological mechanism typically involves **repetitive microtrauma** leading to **microtears, collagen degeneration, and subsequent [[inflammation]]**, making "**[[plantar fasciopathy]]**" a more histologically accurate term. It is a pathological condition most commonly seen in runners, individuals who are **overweight**, and those with **inadequate footwear support**. The condition is represented in coding primarily under fibromatoses of the fascia (**[[M72.2]]**).
+>**[[plantar fasciitis]]** is **the inflammation** or, more accurately, **the degeneration of the plantar fascia, the thick aponeurotic band of tissue on the plantar surface of the foot that supports the medial longitudinal arch**. Clinically, it is distinguished from a heel spur, which is a bony outgrowth that often co-occurs but is not the primary source of pain, and from **[[Achilles tendinitis]]**, which affects the posterior heel. The underlying pathophysiological mechanism typically involves **repetitive microtrauma** leading to **microtears, collagen degeneration, and subsequent [[inflammation]]**, making "**[[plantar fasciopathy]]**" a more histologically accurate term. It is a pathological condition most commonly seen in runners, individuals who are **overweight**, and those with **inadequate footwear support**. The condition is represented in coding primarily under fibromatoses of the fascia (**[[M72.20]]**).
 
 _____
 
@@ -69,7 +69,7 @@ _____
 > 
 > |Code|Description|
 > |---|---|
-> |**[[M72.2]]**|Plantar fascial fibromatosis (includes Plantar fasciitis)|
+> |**[[M72.20]]**|Plantar fascial fibromatosis (includes Plantar fasciitis)|
 > 
 > #### Calcaneal spur (Heel spur)
 > 
@@ -94,7 +94,7 @@ _____
 > 
 > ---
 > 
-> > ⚠️ **Coding Note:** While **[[plantar fasciitis]]** is heavily managed in the **outpatient PM&R or podiatry setting**, inpatient profee encounters may surface this as a secondary diagnosis impacting **medical decision making (MDM)** or during surgical encounters for complex foot reconstruction. The primar**y ICD-10-CM code**, **[[M72.2]]**, is notably not lateralized in the **ICD-10-CM tabular list**; however, associated conditions like **calcaneal spur**s do require laterality. Ensure documentation clearly distinguishes between conservative injection therapies (**[[20550]]**) and surgical interventions. If a patient is admitted for a severe complication or concomitant condition, **[[plantar fasciitis]]** typically does not act as a **CC/MCC**, but should be captured to support the medical necessity of any **active inpatient physical medicine** and **rehabilitation** consults or specific therapeutic treatments during the stay.
+> > ⚠️ **Coding Note:** While **[[plantar fasciitis]]** is heavily managed in the **outpatient PM&R or podiatry setting**, inpatient profee encounters may surface this as a secondary diagnosis impacting **medical decision making (MDM)** or during surgical encounters for complex foot reconstruction. The primar**y ICD-10-CM code**, **[[M72.20]]**, is notably not lateralized in the **ICD-10-CM tabular list**; however, associated conditions like **calcaneal spur**s do require laterality. Ensure documentation clearly distinguishes between conservative injection therapies (**[[20550]]**) and surgical interventions. If a patient is admitted for a severe complication or concomitant condition, **[[plantar fasciitis]]** typically does not act as a **CC/MCC**, but should be captured to support the medical necessity of any **active inpatient physical medicine** and **rehabilitation** consults or specific therapeutic treatments during the stay.
 
 _____
 

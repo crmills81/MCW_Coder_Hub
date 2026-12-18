@@ -71,7 +71,7 @@ _____
 > - **Septo-optic dysplasia** — a syndrome that includes optic nerve **hypoplasia**, absent septum pellucidum, and pituitary **hypoplasia**; coded to [[Q04.4]] (**septo-optic [[dysplasia]]**) with additional codes as appropriate
 > - **[[Oligohydramnios]]** — a major cause of pulmonary **hypoplasia** in utero; reduction in amniotic fluid reduces fetal breathing movements necessary for lung growth; coded to [[O41.00]]-[[O41.03]]
 > - **[[Skeletal dysplasia]]** — a **heterogeneous** group of disorders affecting bone and cartilage development, many of which feature regional or generalized **hypoplasia** (**e.g., Q77.x-Q78.x code range**)
-> - **[[Hematopoiesis]]** — the process of blood cell formation in the bone marrow; impaired **[[hematopoiesis]]** is the mechanism underlying bone marrow **hypoplasia** and aplastic anemia
+> - **[[hematopoiesis]]** — the process of blood cell formation in the bone marrow; impaired **[[hematopoiesis]]** is the mechanism underlying bone marrow **hypoplasia** and aplastic anemia
 
 _____
 

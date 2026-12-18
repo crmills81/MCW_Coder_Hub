@@ -77,7 +77,7 @@ _____
 > - **De Quervain tenosynovitis** — stenosing **tenosynovitis** of the first dorsal compartment (**abductor pollicis longus and extensor pollicis brevis**); coded **[[M65.4]]** (without laterality specification in **ICD-10-CM**); treated with **[[20550]]** injection or surgical release (**[[26145]]**)
 > - **Rotator cuff tear** — partial or complete disruption of one or more of the four **rotator cuff tendons**; non-traumatic coded M75.1xx; traumatic coded S46.0xx; the most commonly repaired **tendon** lesion in orthopaedic surgery (arthroscopic repair CPT **[[29827]]**)
 > - **Collagen type I** — the primary structural protein of tendon; organized in parallel fibril bundles aligned along the axis of tensile stress; reduced cross-linking, aging, and repetitive **microtrauma** reduce type I collagen integrity, leading to **tendinosis**
-> - **[[Enthesopathy]]** — pathology at the **tendon**-bone insertion (**enthesis**); distinct from mid-substance **tendinopathy**; coded M77.x (**enthesopathies**) by site; e.g., lateral **epicondylitis** (**[[M77.11]]/[[M77.12]]**), medial **epicondylitis** (**[[M77.01]]/[[M77.02]]**), **plantar fasciitis ([[M72.2]])**; injection at insertion site coded **[[20551]]**
+> - **[[Enthesopathy]]** — pathology at the **tendon**-bone insertion (**enthesis**); distinct from mid-substance **tendinopathy**; coded M77.x (**enthesopathies**) by site; e.g., lateral **epicondylitis** (**[[M77.11]]/[[M77.12]]**), medial **epicondylitis** (**[[M77.01]]/[[M77.02]]**), **plantar fasciitis ([[M72.20]])**; injection at insertion site coded **[[20551]]**
 > - **[[Tenodesis]]** — surgical procedure anchoring a tendon to bone, typically to restore function after rupture or transfer; **CPT** coded by site and technique (**e.g., biceps tenodesis [[23430]]**)
 > - **[[Tenotomy]]** — surgical or **[[percutaneous]]** cutting of a **tendon** to release **contracture** or correct deformity; **CPT coded** by site and approach (**e.g., percutaneous Achilles [[27605]], open finger flexor [[26060]]**)
 > - **[[Tenorrhaphy]]** — suture repair of a lacerated or ruptured **tendon**; the root operative procedure in most **tendon** repair **CPT** codes (**e.g., [[27650]] Achilles repair, [[26410]] extensor tendon hand repair**)
@@ -179,7 +179,7 @@ _____
 > |**[[M77.10]]**|Lateral epicondylitis, unspecified elbow|
 > |**[[M77.11]]**|Lateral epicondylitis, right elbow (tennis elbow)|
 > |**[[M77.12]]**|Lateral epicondylitis, left elbow (tennis elbow)|
-> |**[[M72.2]]**|Plantar fascial fibromatosis (plantar fasciitis)|
+> |**[[M72.20]]**|Plantar fascial fibromatosis (plantar fasciitis)|
 > 
 > ---
 > 

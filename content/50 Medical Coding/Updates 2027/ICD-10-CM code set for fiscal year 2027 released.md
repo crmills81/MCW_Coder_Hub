@@ -80,7 +80,7 @@ Of the **190** new codes, **33** are related to continuing pregnancy after vanis
 - **[[S23.420S]]** - Sprain of sternoclavicular (joint) (ligament), sequela
 
 > [!tip] **_Editor’s note:_**
-> _To view all the changes included in the FY 2027 code set, visit the CMS website_ [_here_](https://www.cms.gov/medicare/coding-billing/icd-10-codes)_. To read additional coverage by_ JustCoding_, click_ [_here_](https://justcoding.com/articles/healthcare-news-fy-2027-icd-10-cm-code-set-released?__hstc=45649275.f6db38fc757d2a4c649683f0d78d42ea.1787847571021.1787847571021.1787847571021.1&__hssc=45649275.1.1787847571021&__hsfp=42807ef18f3052227be0689dccb7f903)_._
+> _To view all the changes included in the FY 2027 code set, visit the CMS website_ [_here._](https://www.cms.gov/medicare/coding-billing/icd-10-codes)_ To read additional coverage by_ JustCoding_, click_ [_here._](https://justcoding.com/articles/healthcare-news-fy-2027-icd-10-cm-code-set-released?__hstc=45649275.f6db38fc757d2a4c649683f0d78d42ea.1787847571021.1787847571021.1787847571021.1&__hssc=45649275.1.1787847571021&__hsfp=42807ef18f3052227be0689dccb7f903)
 
 <br>
 

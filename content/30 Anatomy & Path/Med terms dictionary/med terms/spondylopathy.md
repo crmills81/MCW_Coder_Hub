@@ -57,7 +57,7 @@ _____
 > - **[[spondylopathy]], unspecified** _(partial form — the nonspecific diagnosis when the type is not documented; [[M48.9]])_
 > - **Other specified spondylopathies** _(clinical descriptor — M48.8X-; used when a named spondylopathy has no more specific code)_
 > - **Spondyloarthropathy / spondyloarthritis** _(related entity — group of inflammatory diseases of the spine and joints, including ankylosing spondylitis, psoriatic, reactive, and enteropathic arthritis)_
-> - **[[Ankylosing spondylitis]]** _(inflammatory subtype — Greek *ankylos* "crooked or curved" + *spondylos* + *[[-itis]]*; M45.-)_
+> - **[[ankylosing spondylitis]]** _(inflammatory subtype — Greek *ankylos* "crooked or curved" + *spondylos* + *[[-itis]]*; M45.-)_
 > - **Inflammatory spondylopathy** _(etiologic subtype — infection or autoimmune; M46.-)_
 > - **Infective spondylopathy** _(etiologic subtype — vertebral [[osteomyelitis]], [[discitis]]; M46.2-, M46.4-, M46.5-)_
 > - **Traumatic / fatigue spondylopathy** _(etiologic subtype — stress or fatigue fracture of a vertebra; M48.4-)_
@@ -74,7 +74,7 @@ _____
 > - **[[Spondylolysis]]** — a defect of the pars interarticularis (M43.0-)
 > - **[[spondylolisthesis]]** — slippage of one vertebra on another (M43.1-)
 > - **[[Spondyloarthropathy]]** — group of inflammatory diseases affecting the spine, SI joints, and other sites, often HLA-B27-linked
-> - **[[Ankylosing spondylitis]]** — chronic inflammatory disease causing sacroiliitis, stiffening, and bony fusion of the spine (M45.-)
+> - **[[ankylosing spondylitis]]** — chronic inflammatory disease causing sacroiliitis, stiffening, and bony fusion of the spine (M45.-)
 > - **[[Sacroiliitis]]** — inflammation of the sacroiliac joints, a hallmark of ankylosing spondylitis and a coded entity in its own right (M46.1)
 > - **[[Discitis]]** — inflammation or infection of an intervertebral disc (M46.4-)
 > - **Vertebral [[osteomyelitis]]** — bone infection of a vertebra, usually bacterial (M46.2-)
