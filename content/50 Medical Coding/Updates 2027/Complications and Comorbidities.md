@@ -528,7 +528,7 @@ E11.319 Type 2 diabetes mellitus with unspecified diabetic retinopathy
 ## 📚 Key References for Your View
 - [[CMS MS-DRG Definitions Manual v43.0]] - Official DRG/CC/MCC logic (v43.1 mid-year update effective 4/1/2026)
 - [[ICD-10-CM Official Guidelines FY 2026]] - Coding rules & POA guidance, effective 10/1/2025
-- [[IRF-PAI Manual v4.2]] - PMR-specific assessment & comorbidity rules
+- [[IRF-PAI Manual v4.4]] - PMR-specific assessment & comorbidity rules
 - [[AAO ICD-10-CM for Ophthalmology]] - Eye-specific coding guidance
 - [[ADL Data CC/MCC Checklist]] - Abbreviated CMS list of qualifying diagnoses 
 - [[CMS Table 6I 6J FY2026]] - Official additions/deletions to MCC and CC lists
